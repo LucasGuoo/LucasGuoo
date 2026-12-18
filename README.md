@@ -1,3 +1,5 @@
+<p align="right"><strong>中文</strong> · <a href="https://github.com/LucasGuoo/LucasGuoo/blob/main/README.en.md">English</a></p>
+
 ## 你好，我是 Lucas
 
 一名喜欢折腾的开发者。
