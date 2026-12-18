@@ -24,3 +24,4 @@ Stay curious. Keep learning. Train regularly. Sleep well.
 
 - [Agent Scaffold](https://github.com/LucasGuoo/agent-scaffold) — A development workflow I’ve put together over time while working with AI coding tools.
 - [Server Ops Framework](https://github.com/LucasGuoo/server-ops-framework) — A way to keep server documentation in Markdown and track changes with Git.
+- [Lucas Skills](https://github.com/LucasGuoo/skills) — A few tools I use to review code, work with DingTalk tables, and organize my notes.
