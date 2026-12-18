@@ -24,3 +24,4 @@
 
 - [Agent Scaffold](https://github.com/LucasGuoo/agent-scaffold) — 在使用 AI 编程工具的过程中，逐渐整理出来的一套开发工作流。
 - [Server Ops Framework](https://github.com/LucasGuoo/server-ops-framework) — 用 Markdown 和 Git 管理服务器运维档案。
+- [Lucas Skills](https://github.com/LucasGuoo/skills) — 写代码、整理钉钉表格、给笔记建索引时，我常用的几个小工具。
