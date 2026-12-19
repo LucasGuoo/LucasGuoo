@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 196">
+<rect width="960" height="196" rx="14" fill="#eff5ee"/>
+<text x="48" y="109" font-family="Georgia,serif" font-size="84" font-weight="bold" fill="#163c33">Lucas<tspan fill="#168360">.</tspan></text>
+<text x="52" y="149" font-family="monospace" font-size="18" letter-spacing="3" fill="#12634c">SOFTWARE DEVELOPER</text>
+<g transform="translate(620 0) scale(.58)" fill="none" stroke="#18473d" stroke-width="2" stroke-linejoin="round">
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" stroke="none" fill="#bdccc3"/></pattern>
+<g id="layer"><path d="M92 118v16l138 69 138-69v-16" fill="#225344"/><path d="M92 118l138-69 138 69-138 69Z"/><path d="M230 187v16" stroke="white"/></g>
+</defs>
+<rect width="460" height="340" fill="url(#dots)" stroke="none"/>
+<path d="M18 198l88 44 53-27M300 224l79 39 58-29M227 83l113-57 77 38" stroke-dasharray="5 5"/>
+<use href="#layer" y="104" fill="#c2d6ff"/><use href="#layer" y="52" fill="#ffdaaa"/><use href="#layer" fill="#a5e2be"/>
+<g transform="matrix(1 .5 -1 .5 230 118)" stroke-width="6" stroke-linecap="round"><path d="M-24-17l-22 17 22 17M24-17L46 0 24 17M8-29L-8 29"/></g>
+<g fill="#fdfcf5"><circle cx="18" cy="198" r="6"/><circle cx="437" cy="234" r="6"/><circle cx="417" cy="64" r="6"/></g>
+<path d="M68 77v28m-14-14h28M393 156v22m-11-11h22" stroke-width="3"/>
+</g></svg>

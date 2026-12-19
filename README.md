@@ -1,27 +1,32 @@
-<p align="right"><strong>中文</strong> · <a href="https://github.com/LucasGuoo/LucasGuoo/blob/main/README.en.md">English</a></p>
+<p align="right"><strong>中文</strong> · <a href="./README.en.md">English</a></p>
+
+![Lucas · 软件开发工程师](./lucas.svg)
 
 ## 你好，我是 Lucas
 
-一名喜欢折腾的开发者。
+我是一名开发工程师，专注于**业务系统和自动化**。我喜欢跟着使用者走一遍流程，看看哪些步骤可以省掉，哪些事情值得交给程序。
 
-平时做业务系统、自动化工具，也折腾服务器和各种 AI 应用。喜欢从自己的需求出发，把脑子里的一些想法慢慢做成可以用的东西。
+工作中，我主导过 CRM 和项目交付系统的设计与上线，把客户跟进、合同和项目交接串起来。我也用 Python 做政策数据采集和同步，在 Linux 上部署服务，排查任务为什么失败，或者为什么根本没跑。
 
-最近在尝试重新构建自己的底层思维。计算机、商业、投资，甚至是健身，都想多花些时间去理解它们背后的原理。
+## 自己想用，于是动手做了
 
-当 AI 让实现一个想法变得越来越容易，我反而觉得，独立思考、提出好问题，以及判断什么值得做，会变得越来越重要。
+**Clawer 2.0** · 个人信息管理系统  
+订阅越来越多，想找回读过的内容却越来越难。我独立负责产品规划、架构、开发和验收，让系统定时采集内容、用 AI 提炼要点，并开发了独立的 MCP 服务，让助手能查到对应原文。
 
-**做一个后 AI 时代的长期主义者。**
+**Ops Console** · 轻量运维模板  
+我把多个服务重复用到的告警和重试逻辑做成了通用模板。每台服务器各自配置规则，核心代码可以复用。我设计了事件协议，把待重试任务存进 SQLite，让服务重启后能接着处理。
 
-保持好奇，持续学习，好好健身，好好睡觉。
+**极简记账** · 本地个人账本  
+我想要一本不用云端账户、买完东西也不用再记一遍的账本。从交互和数据模型到 React Native 客户端、测试和发布流程，都由我独立负责。清单里确认购买，支出就会计入当月账单。
 
-### 最近在做
+## 可以直接用的开源工具
 
-- **Clawer** — 收集、整理和消化互联网上的信息。
-- **Ops Console** — 集中管理各个服务的运行事件与告警。
-- **极简记账** — 给自己做的记账 App，简单一点，才容易坚持。
+- [**Agent Scaffold**](https://github.com/LucasGuoo/agent-scaffold) · 和 AI 一起写代码时，用来理清需求、安排开发和交接工作。
+- [**Server Ops Framework**](https://github.com/LucasGuoo/server-ops-framework) · 用 Markdown 记录服务器配置和核验步骤，用 Git 追踪变化。
+- [**Lucas Skills**](https://github.com/LucasGuoo/skills) · 我常用的代码审查、钉钉表格处理和笔记索引工具。
 
-### 开源项目
+---
 
-- [Agent Scaffold](https://github.com/LucasGuoo/agent-scaffold) — 在使用 AI 编程工具的过程中，逐渐整理出来的一套开发工作流。
-- [Server Ops Framework](https://github.com/LucasGuoo/server-ops-framework) — 用 Markdown 和 Git 管理服务器运维档案。
-- [Lucas Skills](https://github.com/LucasGuoo/skills) — 写代码、整理钉钉表格、给笔记建索引时，我常用的几个小工具。
+AI 让实现想法越来越容易，我反而更常问自己，**什么值得做？**
+
+写代码之外，也在学习商业、投资和健身。保持好奇，好好训练，好好睡觉。
