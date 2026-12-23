@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 422" role="img" aria-labelledby="title">
+<title id="title">One ledger with two reporting rules</title>
+<rect width="880" height="422" rx="16" fill="#f7f8f5"/>
+<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="24" y="24" width="380" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="214.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">Direct entry</text>
+<text x="214.0" y="87.0" font-size="16" fill="#425952">Amount, category, time</text>
+<rect x="476" y="24" width="380" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="666.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">Confirm a purchase</text>
+<text x="666.0" y="87.0" font-size="16" fill="#425952">Price, item link, budget choice</text>
+<path d="M214 108V157m-6 -6l6 7 6 -7" fill="none" stroke="#754420" stroke-width="2" stroke-linejoin="round"/>
+<path d="M666 108V157m-6 -6l6 7 6 -7" fill="none" stroke="#754420" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="160" width="832" height="92" rx="10" fill="#754420" stroke="#754420"/>
+<text x="440.0" y="202.0" font-weight="bold" font-size="21" fill="#ffffff">One transaction ledger</text>
+<text x="440.0" y="227.0" font-size="16" fill="#f4fffb">SQLite   /   The purchase and item update commit together</text>
+<path d="M214 252V301m-6 -6l6 7 6 -7" fill="none" stroke="#754420" stroke-width="2" stroke-linejoin="round"/>
+<path d="M666 252V301m-6 -6l6 7 6 -7" fill="none" stroke="#754420" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="304" width="380" height="94" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="214.0" y="347.0" font-weight="bold" font-size="21" fill="#163c33">Monthly and daily spend</text>
+<text x="214.0" y="372.0" font-size="16" fill="#425952">All active expenses</text>
+<rect x="476" y="304" width="380" height="94" rx="10" fill="#f6e8d4" stroke="#f6e8d4"/>
+<text x="666.0" y="347.0" font-weight="bold" font-size="21" fill="#754420">Categories and budgets</text>
+<text x="666.0" y="372.0" font-size="16" fill="#754420">Direct expenses + opted-in purchases</text>
+</g>
+</svg>

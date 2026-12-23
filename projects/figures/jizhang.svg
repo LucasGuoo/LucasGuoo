@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 422" role="img" aria-labelledby="title">
+<title id="title">同一笔交易，两种统计口径</title>
+<rect width="880" height="422" rx="16" fill="#f7f8f5"/>
+<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="24" y="24" width="380" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="214.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">直接记账</text>
+<text x="214.0" y="87.0" font-size="16" fill="#425952">金额、分类、发生时间</text>
+<rect x="476" y="24" width="380" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="666.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">清单确认购买</text>
+<text x="666.0" y="87.0" font-size="16" fill="#425952">实际金额、条目关联、是否计入预算</text>
+<path d="M214 108V157m-6 -6l6 7 6 -7" fill="none" stroke="#754420" stroke-width="2" stroke-linejoin="round"/>
+<path d="M666 108V157m-6 -6l6 7 6 -7" fill="none" stroke="#754420" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="160" width="832" height="92" rx="10" fill="#754420" stroke="#754420"/>
+<text x="440.0" y="202.0" font-weight="bold" font-size="21" fill="#ffffff">同一份交易流水</text>
+<text x="440.0" y="227.0" font-size="16" fill="#f4fffb">SQLite   /   清单条目与交易在同一事务中更新</text>
+<path d="M214 252V301m-6 -6l6 7 6 -7" fill="none" stroke="#754420" stroke-width="2" stroke-linejoin="round"/>
+<path d="M666 252V301m-6 -6l6 7 6 -7" fill="none" stroke="#754420" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="304" width="380" height="94" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="214.0" y="347.0" font-weight="bold" font-size="21" fill="#163c33">月度支出与每日趋势</text>
+<text x="214.0" y="372.0" font-size="16" fill="#425952">统计全部有效支出</text>
+<rect x="476" y="304" width="380" height="94" rx="10" fill="#f6e8d4" stroke="#f6e8d4"/>
+<text x="666.0" y="347.0" font-weight="bold" font-size="21" fill="#754420">分类排行与分类预算</text>
+<text x="666.0" y="372.0" font-size="16" fill="#754420">普通支出 + 勾选计入的清单支出</text>
+</g>
+</svg>

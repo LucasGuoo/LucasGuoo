@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 432" role="img" aria-labelledby="title">
+<title id="title">从资料入站到原文检索</title>
+<rect width="880" height="432" rx="16" fill="#f7f8f5"/>
+<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="24" y="24" width="246" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="147.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">订阅计划</text>
+<text x="147.0" y="87.0" font-size="16" fill="#425952">RSS 定时检查</text>
+<rect x="317" y="24" width="246" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="440.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">独立链接</text>
+<text x="440.0" y="87.0" font-size="16" fill="#425952">显式提交一篇文章</text>
+<rect x="610" y="24" width="246" height="84" rx="10" fill="#dceee4" stroke="#dceee4"/>
+<text x="733.0" y="62.0" font-weight="bold" font-size="21" fill="#125644">快摘与主题</text>
+<text x="733.0" y="87.0" font-size="16" fill="#125644">完整材料 + 处理许可</text>
+<path d="M147 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<path d="M440 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<path d="M711 152V111m-6 6l6 -7 6 7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<path d="M755 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="152" width="832" height="100" rx="10" fill="#125644" stroke="#125644"/>
+<text x="440.0" y="198.0" font-weight="bold" font-size="21" fill="#ffffff">PostgreSQL</text>
+<text x="440.0" y="223.0" font-size="16" fill="#f4fffb">发布条目与出处　 / 　正文与指纹　 / 　处理结果　 / 　任务与回执</text>
+<path d="M219 252V299m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<path d="M661 252V299m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="302" width="390" height="102" rx="10" fill="#dceee4" stroke="#dceee4"/>
+<text x="219.0" y="349.0" font-weight="bold" font-size="21" fill="#125644">MCP 查询</text>
+<text x="219.0" y="374.0" font-size="16" fill="#125644">搜索 → 核对来源 → 分页读原文</text>
+<rect x="466" y="302" width="390" height="102" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="661.0" y="349.0" font-weight="bold" font-size="21" fill="#163c33">飞书同步 · 可选</text>
+<text x="661.0" y="374.0" font-size="16" fill="#425952">写前核对，写后回读</text>
+</g>
+</svg>

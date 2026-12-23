@@ -10,19 +10,19 @@ At work, I led the design and rollout of CRM and project delivery systems that c
 
 ## Projects I built for myself
 
-Each title links to a short case study using fictional data. The source code is private.
+I wrote about the design decisions that took the most thought. Each title opens an architecture diagram, implementation notes and experiments with fictional data. The source code is private.
 
 [**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.en.md) · Personal information management
 
-The more feeds I followed, the harder it got to find things I’d read. I took Clawer from product planning and architecture through development and acceptance testing on my own. It collects updates on a schedule and summarizes them with AI. I built a separate MCP service so assistants can retrieve the original text.
+Should an assistant summarize an article when the collector only found the opening paragraph? I separated feed collection, text verification and summarization. A background worker organizes the library while a standalone MCP service lets assistants trace claims back to the source.
 
 [**Ops Console**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/ops-console.en.md) · Lightweight operations template
 
-I pulled the alert and retry logic I kept rewriting into a shared core with separate rules for each server. I designed the event protocol and used SQLite to keep pending retries intact across restarts.
+When the 8 a.m. report is missing, I need to check dispatch, execution and delivery. I built a shared event receiver that keeps those records distinct, restores scheduled retries after a restart and prevents a late recovery message from closing a newer incident.
 
 [**Jizhang (极简记账)**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/jizhang.en.md) · On-device expense tracker
 
-I wanted a ledger that worked without a cloud account or having to log a purchase twice. Confirming a purchase on my shopping list adds it to my monthly spending. I designed the interactions and data model, built the React Native app and handled testing and the release workflow.
+Checking off a purchase adds it to my ledger. A dinner with friends can have its own plan or count toward my everyday food budget. I used React Native and SQLite to keep purchases and reversals consistent while calculating spending and budget balances from the same transactions.
 
 ## Tools I share on GitHub
 

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 432" role="img" aria-labelledby="title">
+<title id="title">From intake to retrieval</title>
+<rect width="880" height="432" rx="16" fill="#f7f8f5"/>
+<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="24" y="24" width="246" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="147.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">Feed schedules</text>
+<text x="147.0" y="87.0" font-size="16" fill="#425952">Scheduled RSS checks</text>
+<rect x="317" y="24" width="246" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="440.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">Single URL</text>
+<text x="440.0" y="87.0" font-size="16" fill="#425952">One-off submission</text>
+<rect x="610" y="24" width="246" height="84" rx="10" fill="#dceee4" stroke="#dceee4"/>
+<text x="733.0" y="62.0" font-weight="bold" font-size="21" fill="#125644">Summary and topics</text>
+<text x="733.0" y="87.0" font-size="16" fill="#125644">Verified text + permission</text>
+<path d="M147 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<path d="M440 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<path d="M711 152V111m-6 6l6 -7 6 7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<path d="M755 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="152" width="832" height="100" rx="10" fill="#125644" stroke="#125644"/>
+<text x="440.0" y="198.0" font-weight="bold" font-size="21" fill="#ffffff">PostgreSQL</text>
+<text x="440.0" y="223.0" font-size="16" fill="#f4fffb">Items and origins   /   Text and fingerprints   /   Results   /   Jobs and receipts</text>
+<path d="M219 252V299m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<path d="M661 252V299m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="302" width="390" height="102" rx="10" fill="#dceee4" stroke="#dceee4"/>
+<text x="219.0" y="349.0" font-weight="bold" font-size="21" fill="#125644">MCP queries</text>
+<text x="219.0" y="374.0" font-size="16" fill="#125644">Search → check sources → read pages</text>
+<rect x="466" y="302" width="390" height="102" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
+<text x="661.0" y="349.0" font-weight="bold" font-size="21" fill="#163c33">Feishu sync · optional</text>
+<text x="661.0" y="374.0" font-size="16" fill="#425952">Check before writing, read back after</text>
+</g>
+</svg>
