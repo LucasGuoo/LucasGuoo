@@ -10,13 +10,13 @@ At work, I led the design and rollout of CRM and project delivery systems that c
 
 ## Projects I built for myself
 
-I wrote about the design decisions that took the most thought. Each title opens an architecture diagram, implementation notes and experiments with fictional data. The source code is private.
+I wrote about the design decisions that took the most thought. Each title opens an architecture diagram, implementation notes and experiments with fictional data. The full projects remain private.
 
 [**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.en.md) · Personal information management
 
 Should an assistant summarize an article when the collector only found the opening paragraph? I separated feed collection, text verification and summarization. A background worker organizes the library while a standalone MCP service lets assistants trace claims back to the source.
 
-[**Ops Console**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/ops-console.en.md) · Lightweight operations template
+[**Ops Console**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/ops-console.en.md) · Lightweight operations template · [Run the open-source demo](https://github.com/LucasGuoo/ops-console-lab/blob/main/README.en.md)
 
 When the 8 a.m. report is missing, I need to check dispatch, execution and delivery. I built a shared event receiver that keeps those records distinct, restores scheduled retries after a restart and prevents a late recovery message from closing a newer incident.
 

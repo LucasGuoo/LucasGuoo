@@ -8,6 +8,8 @@ I turned the retry and alert handling I kept rebuilding into a template for indi
 
 **Python · aiohttp · SQLite · systemd · GitHub Actions**
 
+[Try Ops Console Lab](https://github.com/LucasGuoo/ops-console-lab/blob/main/README.en.md) · Move a recovery signal from 08:02 to 08:04 and see whether the failure at 08:05 starts a new incident. The replay runs locally with Python and a temporary SQLite database.
+
 ## The deployment model sets the boundaries
 
 Servers have different jobs, credentials and notification targets, but they often handle failures in similar ways. I maintain one versioned core. Each instance owns its rules, permitted actions, secrets, database and logs. Rules drive the response even when no external AI assistant is connected. Replacing the core during an upgrade can leave local history intact.
@@ -58,7 +60,9 @@ For explicit groups, SQLite commits the incident transition and event associatio
 
 ## What I verified
 
-I reran 83 local tests covering rules, incident recovery, health checks and heartbeats. In a separate two-process experiment, process A scheduled a job four seconds ahead and exited normally. Process B restored it from the same temporary SQLite database. The local mock was called once and the queue emptied. One call produced two log rows, so I measured invocations directly.
+I reran 83 local tests covering rules, incident recovery, health checks and heartbeats. In a separate two-process experiment, process A scheduled a job four seconds ahead and exited normally. Process B restored it from the same temporary SQLite database. The mock ran once, yet two log rows showed up.
+
+The scheduler had logged the job both at enqueue time and again on startup. I changed the recovery path to check for a record by queue ID first. Repeating the experiment gave one call, one completed row and an empty queue. The [open-source replay](https://github.com/LucasGuoo/ops-console-lab/blob/main/ops_replay/demo.py) simplifies the setup and counts calls independently of the stored attempts.
 
 This covers a controlled restart. A crash after a remote action takes effect but before its success is recorded still calls for downstream idempotency or reconciliation.
 

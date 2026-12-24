@@ -10,13 +10,13 @@
 
 ## 自己想用，于是动手做了
 
-我把三个项目里最费心的设计决定写了下来。点进项目名可以看到架构图、实现细节和用虚构数据做的实验。源码保留在私有仓库。
+我把三个项目里最费心的设计决定写了下来。点进项目名可以看到架构图、实现细节和用虚构数据做的实验。完整项目保留在私有仓库。
 
 [**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.md) · 个人信息管理系统
 
 一篇文章只抓到了开头，AI 该不该概括全文？我把订阅采集、正文核验和摘要拆成独立步骤。后台持续整理资料，助手通过 MCP 检索原文，读者可以从一条结论回到它的出处。
 
-[**Ops Console**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/ops-console.md) · 轻量运维模板
+[**Ops Console**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/ops-console.md) · 轻量运维模板 · [运行开源示例](https://github.com/LucasGuoo/ops-console-lab)
 
 早上八点的日报没到，问题可能出在派发、执行或回报。我把三个环节的记录串起来，让多个工具共用一套故障处理逻辑。重启后能接着重试，迟到的恢复消息也不会误关新故障。
 
