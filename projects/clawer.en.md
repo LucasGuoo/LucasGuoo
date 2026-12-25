@@ -8,6 +8,10 @@ I planned, designed, built and tested Clawer 2.0, including its standalone MCP s
 
 **Python · PostgreSQL · RSS · MCP · Feishu Base**
 
+[Download the offline demo](https://github.com/LucasGuoo/clawer-evidence-lab/releases/latest/download/clawer-evidence.html) · [Explore the Clawer Evidence Lab source](https://github.com/LucasGuoo/clawer-evidence-lab/blob/main/README.en.md)
+
+Can you still catch the last bus at 23:30 tonight? The summary says yes, and its quote appears in the original. Open the demo, choose English and read the lines around the highlight. The later departure is still awaiting approval.
+
 ## Why the library sits at the center
 
 Feeds should keep updating when I close the assistant. If today’s collection stalls, I still want to search yesterday’s articles. A scheduler and background worker handle intake. A separate MCP service handles queries. They share the same application modules and PostgreSQL database. Feishu is an optional reading view.
@@ -47,6 +51,10 @@ Suppose I remember only the phrase “night bus.” Three read-only tools form t
 Feishu introduces a separate consistency problem. A remote edit can conflict with a pending update. The writer checks the last confirmed version before overwriting a row, then reads the fields back. An uncertain delivery stays unresolved until a read-only check finds one exact match.
 
 ## What I checked locally
+
+I built a separate [bilingual demo](https://github.com/LucasGuoo/clawer-evidence-lab/blob/main/README.en.md) for three checks. Under Coverage, two documents each occupy 48,000 bytes. Only one fits in eight parts because a three-byte character cannot fit into the two bytes left at a cut. A third example shows how moving a sentence boundary can preserve a document that would otherwise be rejected. The demo runs locally in the browser on fictional data.
+
+I ran the following experiments in Clawer itself.
 
 | Experiment | Observed result |
 | --- | --- |

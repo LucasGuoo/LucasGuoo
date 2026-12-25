@@ -12,7 +12,7 @@ At work, I led the design and rollout of CRM and project delivery systems that c
 
 I wrote about the design decisions that took the most thought. Each title opens an architecture diagram, implementation notes and experiments with fictional data. The full projects remain private.
 
-[**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.en.md) · Personal information management
+[**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.en.md) · Personal information management · [Run the open-source demo](https://github.com/LucasGuoo/clawer-evidence-lab/blob/main/README.en.md)
 
 Should an assistant summarize an article when the collector only found the opening paragraph? I separated feed collection, text verification and summarization. A background worker organizes the library while a standalone MCP service lets assistants trace claims back to the source.
 

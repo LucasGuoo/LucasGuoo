@@ -12,7 +12,7 @@
 
 我把三个项目里最费心的设计决定写了下来。点进项目名可以看到架构图、实现细节和用虚构数据做的实验。完整项目保留在私有仓库。
 
-[**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.md) · 个人信息管理系统
+[**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.md) · 个人信息管理系统 · [运行开源示例](https://github.com/LucasGuoo/clawer-evidence-lab)
 
 一篇文章只抓到了开头，AI 该不该概括全文？我把订阅采集、正文核验和摘要拆成独立步骤。后台持续整理资料，助手通过 MCP 检索原文，读者可以从一条结论回到它的出处。
 
