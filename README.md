@@ -8,9 +8,9 @@
 
 ## 自己想用，于是动手做了
 
-[**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.md) · 个人信息管理系统 · [交互示例](https://github.com/LucasGuoo/clawer-evidence-lab)
+[**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.md) · 个人资讯追踪系统 · [三个离线实验](https://github.com/LucasGuoo/clawer-evidence-lab)
 
-AI 引用的原话没错，为什么结论还是错了？我把采集、正文核验和摘要分开处理，让助手通过 MCP 找回原文，读者能顺着引文核对上下文。
+每天看不完的文章和视频，哪些值得花半小时？一个月后再看，同一件事有了什么变化？我做了一个后台服务，持续整理自己选的来源，让 AI 助手能查回原文和转写。下一步，想把散落在不同地方的报道、实测和分歧串起来。
 
 [**Ops Console**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/ops-console.md) · 运维自动化 · [重放故障](https://github.com/LucasGuoo/ops-console-lab)
 

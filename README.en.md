@@ -8,9 +8,9 @@ I like walking through a task with the people who do it. If they have to enter t
 
 ## Projects I built for myself
 
-[**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.en.md) · Personal information management · [Interactive demo](https://github.com/LucasGuoo/clawer-evidence-lab/blob/main/README.en.md)
+[**Clawer 2.0**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/clawer.en.md) · Following stories over time · [Three offline experiments](https://github.com/LucasGuoo/clawer-evidence-lab/blob/main/README.en.md)
 
-How can a summary quote an article exactly and still get it wrong? I separated collection, text verification and summarization. An assistant can use MCP to retrieve the original so readers can check each quote in context.
+Which article or video is worth half an hour today? What will have changed a month from now? I built a service that follows sources I choose and lets my AI assistants search the original text and transcripts. Next I want to connect reports, independent tests and disagreements across sources.
 
 [**Ops Console**](https://github.com/LucasGuoo/LucasGuoo/blob/main/projects/ops-console.en.md) · Operations automation · [Replay an incident](https://github.com/LucasGuoo/ops-console-lab/blob/main/README.en.md)
 

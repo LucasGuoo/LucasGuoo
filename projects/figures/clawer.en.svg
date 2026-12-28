@@ -1,30 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 432" role="img" aria-labelledby="title">
-<title id="title">From intake to retrieval</title>
-<rect width="880" height="432" rx="16" fill="#f7f8f5"/>
-<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
-<rect x="24" y="24" width="246" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
-<text x="147.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">Feed schedules</text>
-<text x="147.0" y="87.0" font-size="16" fill="#425952">Scheduled RSS checks</text>
-<rect x="317" y="24" width="246" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
-<text x="440.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">Single URL</text>
-<text x="440.0" y="87.0" font-size="16" fill="#425952">One-off submission</text>
-<rect x="610" y="24" width="246" height="84" rx="10" fill="#dceee4" stroke="#dceee4"/>
-<text x="733.0" y="62.0" font-weight="bold" font-size="21" fill="#125644">Summary and topics</text>
-<text x="733.0" y="87.0" font-size="16" fill="#125644">Verified text + permission</text>
-<path d="M147 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<path d="M440 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<path d="M711 152V111m-6 6l6 -7 6 7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<path d="M755 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<rect x="24" y="152" width="832" height="100" rx="10" fill="#125644" stroke="#125644"/>
-<text x="440.0" y="198.0" font-weight="bold" font-size="21" fill="#ffffff">PostgreSQL</text>
-<text x="440.0" y="223.0" font-size="16" fill="#f4fffb">Items and origins   /   Text and fingerprints   /   Results   /   Jobs and receipts</text>
-<path d="M219 252V299m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<path d="M661 252V299m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<rect x="24" y="302" width="390" height="102" rx="10" fill="#dceee4" stroke="#dceee4"/>
-<text x="219.0" y="349.0" font-weight="bold" font-size="21" fill="#125644">MCP queries</text>
-<text x="219.0" y="374.0" font-size="16" fill="#125644">Search → check sources → read pages</text>
-<rect x="466" y="302" width="390" height="102" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
-<text x="661.0" y="349.0" font-weight="bold" font-size="21" fill="#163c33">Feishu sync · optional</text>
-<text x="661.0" y="374.0" font-size="16" fill="#425952">Check before writing, read back after</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 665" role="img" aria-labelledby="title desc">
+<title id="title">Clawer 2.0 · From source to reader</title>
+<desc id="desc">One backend prepares articles and videos. It stores material separately from analysis and serves assistants and Feishu.</desc>
+<rect x="0" y="0" width="820" height="665" rx="10" fill="#f6f8f4" stroke="#f6f8f4"/>
+<g font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="24" width="368" height="86" rx="10" fill="#fff" stroke="#d1dcd5"/><text x="210" y="59" text-anchor="middle" font-size="22" font-weight="650" fill="#123d34">Selected sources</text><text x="210" y="89" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">Check for updates or fill past gaps</text>
+<rect x="426" y="24" width="368" height="86" rx="10" fill="#fff" stroke="#d1dcd5"/><text x="610" y="59" text-anchor="middle" font-size="22" font-weight="650" fill="#123d34">Individual links</text><text x="610" y="89" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">Save a single publication</text>
+<path d="M210 111v29m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 111v29m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="144" width="768" height="232" rx="10" fill="#e6eee7" stroke="#c8d7cc"/>
+<text x="410" y="179" text-anchor="middle" font-size="21" font-weight="600" fill="#245344">Background jobs · Record the origin, then prepare the text</text>
+<rect x="44" y="200" width="356" height="106" rx="10" fill="#fff" stroke="#fff"/>
+<rect x="420" y="200" width="356" height="106" rx="10" fill="#fff" stroke="#fff"/>
+<text x="222" y="240" text-anchor="middle" font-size="22" font-weight="650" fill="#183b33">Articles</text>
+<text x="222" y="274" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">Extract text and check completeness</text>
+<text x="598" y="240" text-anchor="middle" font-size="22" font-weight="650" fill="#183b33">Videos</text>
+<text x="598" y="274" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">Prefer captions, transcribe as needed</text>
+<text x="410" y="351" text-anchor="middle" font-size="19" font-weight="600" fill="#245344">With permission, summarize complete material and expand selected items</text>
+<path d="M210 377v29m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 377v29m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="410" width="768" height="104" rx="10" fill="#134d40" stroke="#134d40"/>
+<text x="410" y="451" text-anchor="middle" font-size="24" font-weight="650" fill="#fff">Shared library · PostgreSQL</text>
+<text x="410" y="486" text-anchor="middle" font-size="19" font-weight="400" fill="#e2f4e8">Origins and dates   /   Text and transcripts   /   Summaries   /   Jobs and receipts</text>
+<path d="M210 515v35m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 515v35m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="555" width="368" height="86" rx="10" fill="#deeee6" stroke="#a6c9b6"/><text x="210" y="590" text-anchor="middle" font-size="22" font-weight="650" fill="#123d34">Personal assistant · MCP</text><text x="210" y="620" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">Search excerpts and read the source</text>
+<rect x="426" y="555" width="368" height="86" rx="10" fill="#deeee6" stroke="#a6c9b6"/><text x="610" y="590" text-anchor="middle" font-size="22" font-weight="650" fill="#123d34">Feishu table</text><text x="610" y="620" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">Browse a synced reading view</text>
+</g></svg>

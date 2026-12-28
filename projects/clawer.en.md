@@ -1,65 +1,93 @@
 [← Lucas](../README.en.md)　 / 　[中文](clawer.md) · **English**
 
-# Clawer 2.0 · From an AI summary back to its source
+# Clawer 2.0 · Following a story when I can’t read everything
 
-I often remember a conclusion long after I’ve forgotten who wrote it or when. Saving every article helps, but when I ask an assistant “Which sources mentioned this last month?” I also want to know what it searched, how much of each article it saw and which version it quoted.
+Sometimes I follow a writer just to hear what they’ll make of the next development in a story. I can subscribe to ten people like that in a few minutes. I can’t give myself ten times as many hours to read their articles and watch their videos.
 
-I planned, designed, built and tested Clawer 2.0, including its standalone MCP service for AI assistants. Here’s how an article becomes a record I can check later.
+The pieces of a story rarely turn up in one place. I might see an announcement first. A few days later someone runs a test. It takes longer for people who use the product every day to start talking about what went wrong.
 
-**Python · PostgreSQL · RSS · MCP · Feishu Base**
+If I have half an hour today, **which article should I finish? Which part of a long video is worth watching?** A month later, I have a different question. **Why were we so optimistic about this? What held up, and what would I reconsider?**
 
-[Download the offline demo](https://github.com/LucasGuoo/clawer-evidence-lab/releases/latest/download/clawer-evidence.html) · [Explore the Clawer Evidence Lab source](https://github.com/LucasGuoo/clawer-evidence-lab/blob/main/README.en.md)
+That’s why I started Clawer. I want a personal library I can keep coming back to. I choose the sources. Clawer follows them and prepares the articles and videos for reading. When a question takes shape, I can ask whichever AI assistant I’m using to help me trace the story through those materials.
 
-Can you still catch the last bus at 23:30 tonight? The summary says yes, and its quote appears in the original. Open the demo, choose English and read the lines around the highlight. The later departure is still awaiting approval.
+## Would a daily pile of summaries solve it?
 
-## Why the library sits at the center
+The earlier version of Clawer could already find updates across sources, extract articles, transcribe videos and archive the results. Working on 2.0, I ran into a harder problem. Even if I got every piece down to a few sentences, I’d still have a long list sorted by publication date. **I’d still be doing all the work of figuring out how the pieces fit together.**
 
-Feeds should keep updating when I close the assistant. If today’s collection stalls, I still want to search yesterday’s articles. A scheduler and background worker handle intake. A separate MCP service handles queries. They share the same application modules and PostgreSQL database. Feishu is an optional reading view.
+Imagine I’m following the cost of coding with AI. Here’s a fictional stretch of my reading list.
 
-![Feeds and individual URLs enter PostgreSQL. Processing reads verified text and returns results. MCP and Feishu consume the library independently.](figures/clawer.en.svg)
-
-For a personal system, a modular monolith gives me a useful transaction boundary. When I save an article’s origin, I can also record the work needed to fetch its text. If the process exits immediately after commit, the next step is still on record. The trade-off is that modules share a database, so each stage needs a clear owner for state changes.
-
-## Three decisions at intake
-
-| Question | Design | Why it matters |
-| --- | --- | --- |
-| What should run, and when? | A source identifies a feed. A plan defines scope, cadence and pause state. A single URL can enter the queue independently. | Saving one article shouldn’t start a permanent subscription. |
-| Have I seen this publication before? | Store the publication separately from its discovery paths. Prefer a verified platform ID or an exact locator within its scope. | Multiple paths can lead to one item. Matching titles alone can’t establish identity. Conflicts remain visible. |
-| Where can the next run safely start? | Save a snapshot of the feed, a manifest and a receipt for each observation. | After an interruption the feed may have changed. The saved input makes recovery possible. |
-
-**When is it safe to advance a checkpoint?** Suppose nine of ten observed items are already saved. The tenth still needs its article text. Discovery can finish if the manifest is complete, every observation has a receipt and the last input is durable and replayable. If that input is missing, the nine completed items stay saved and the checkpoint waits. This accounts for the observed response, with no guarantee about articles that had already dropped out of the feed.
-
-## Which text can the model use?
-
-A successful HTTP response might contain only a teaser. The material stage checks the address, page structure, extraction evidence and known gaps. It distinguishes complete, incomplete and uncertain material. The latter two retain diagnostic evidence without displacing verified text or qualifying for a formal summary.
-
-Clawer tracks a fingerprint of the material and the processing rules. Short articles take one step. For longer ones, the planner favors headings, blocks and sentence boundaries, keeping start and end offsets. It combines the segment results in order. Each key point must include a quote found in the source. That proves the passage exists. Readers still need the surrounding text to judge the interpretation.
-
-Paid requests have their own failure mode. The system records a call and reserves budget before sending it, then leaves the database transaction before making the network request. If the outcome is uncertain, it blocks a second submission of that step. This trades some waiting time for protection against duplicate charges.
-
-Automated topic classification has a separate authorization and expiry. Enabling summaries doesn’t automatically allocate spending to classification. A query can narrow results by source, topic and time while checking that the classification still applies.
-
-## How an assistant follows the evidence
-
-Suppose I remember only the phrase “night bus.” Three read-only tools form the default path.
-
-1. **`search_items`** looks in titles, article text and applicable summaries. It returns matched fields and snippets, using literal fragments for Chinese and word-based search with stemming for English.
-2. **`get_item`** shows origins, material completeness and which summary still applies. A change to the selected material or processing rules can invalidate an old result.
-3. **`read_text`** pages through the source by character offset. Reading the article doesn’t launch collection or incur a new model call.
-
-Feishu introduces a separate consistency problem. A remote edit can conflict with a pending update. The writer checks the last confirmed version before overwriting a row, then reads the fields back. An uncertain delivery stays unresolved until a read-only check finds one exact match.
-
-## What I checked locally
-
-I built a separate [bilingual demo](https://github.com/LucasGuoo/clawer-evidence-lab/blob/main/README.en.md) for three checks. Under Coverage, two documents each occupy 48,000 bytes. Only one fits in eight parts because a three-byte character cannot fit into the two bytes left at a cut. A third example shows how moving a sentence boundary can preserve a document that would otherwise be rejected. The demo runs locally in the browser on fictional data.
-
-I ran the following experiments in Clawer itself.
-
-| Experiment | Observed result |
+| What turns up | What I want to keep |
 | --- | --- |
-| Repeat “中文句子。” 1,300 times | The 6,500 characters split into 2,000, 2,000, 2,000 and 500. Reassembling the spans reproduced the input exactly. |
-| Increase the same fixture from 3,200 sentences to 3,201 | The first fit eight segments. The second was explicitly blocked by the current segmentation policy, with no silent truncation. |
-| Change a fictional book club notice from Wednesday to Friday in Chinese | Both titles took 21 UTF-8 bytes. A field comparison detected the edit. |
+| Monday. A model provider announces a 50% cut in input prices. | The original terms. Which price changed, and when does it take effect? |
+| Tuesday. Three outlets cover the cut. | Three references, all pointing to Monday’s announcement. They add no independent confirmation. |
+| Thursday. A developer posts a 40-minute test. The same task now costs more. | The task, the number of retries and the bill. I’d go back to the video to see exactly how they ran it. |
+| The following week. A coding tool changes its default retry policy. | A separate development. It could affect future tests, and it gives me a reason to keep the tool version from the earlier one. |
 
-I reran 14 local tests covering search, segmentation, delivery size and readback. The segment limit applies to this fixture and policy. These tests didn’t call a paid model or write to a live Feishu table. Cross-source event linking and periodic analysis remain future work.
+**A lower input price and a higher bill per completed task can both be true.** Suppose the input size per attempt stays the same, but a task that used to take one try now takes three. Even at half the price, input alone costs 1.5 times as much. Next time someone says a model is cheaper, I’ll ask what they measured. The price per unit of input, or the cost of finishing a job?
+
+That’s the kind of understanding I want to build over time. A news item tells me what changed. A long video lets me inspect the method. A comment might give me one good question to investigate. I’d keep different things from each of them.
+
+## One publication, one event, one question worth following
+
+I’ve split that goal into three stages. **The first is under validation. The next two describe where I want to take the product.**
+
+1. **A publication.** Keep the source, dates and readable material for each article or video. Start with a brief summary, then open a detailed one, the original text or the transcript. A different model can work from that material later.
+2. **An event.** Group the announcement and coverage of the same price cut. Distinguish the primary source, retellings and independent tests. The new retry policy deserves its own event. Both affect costs, but different things changed at different times.
+3. **A continuing question.** Describe an interest in my own words, such as “What does it actually cost to finish a development task with AI?” A weekly review could follow progress, trends and disagreements across events, point to the tests behind a claim and flag sources it couldn’t check.
+
+One rule runs through all three stages. **If a channel check failed last week, the review should show a gap in coverage.** Silence in my library tells me very little about what happened in the world.
+
+## Why I started with a backend that can run on its own
+
+I originally considered building my own reading app. I decided to give the material and the work in progress a home of their own first. Closing a chat should leave subscriptions running. Switching assistants should leave my reading history intact. For a quick look at recent items, I can use a Feishu table.
+
+That decision also defines the division of work. An assistant can help me find a new source on the web. Once I choose it, Clawer handles the recurring work of checking for updates, keeping the originals and recording gaps. When I want to compare two claims, the assistant can search the library, look further afield and put together an answer.
+
+![Subscriptions and individual links feed a shared library. Background jobs prepare articles and videos, while assistants and Feishu read the results.](figures/clawer.en.svg)
+
+### Finding a video is only the first step
+
+A video link may turn up immediately. Its captions may be incomplete, and transcription takes time. Tracking discovery separately from readiness lets the next check run while keeping the unfinished work visible.
+
+- **Sources and schedules.** I can check a channel for new releases and request an older date range separately. Saving one link carries no subscription commitment.
+- **Publications and paths to them.** A feed and a link I submit can lead to the same article. Once its identity is clear, I keep both paths and one copy of the material. Three outlets writing their own stories still produce three distinct publications.
+- **Material and analysis.** The system extracts article text and prefers usable captions for video. When necessary, it can schedule authorized transcription. A failed summary leaves the text available for another attempt. A page that yields only an introduction stays flagged as incomplete.
+
+This distinction drives a concrete decision in RSS collection. Suppose a feed lists ten articles and the last one won’t load. If all ten publications are recorded and there’s enough saved input to retry the last one, discovery can advance its checkpoint. If even the link to the tenth article was lost, it has to stop. The next time we check, the feed might have dropped that entry.
+
+### Which text can the model use?
+
+A short summary helps me decide what to read next. The system checks material for completeness first. For long documents it tracks the span of every segment to detect omissions. After summarization it checks that quotes occur in the source. I still need the surrounding passage to tell whether a sentence was a conclusion, an assumption or an exception.
+
+A detailed summary costs more time and money. Think of the price cut. A two-paragraph announcement might be my strongest source, and I can read it in full. I’d spend more of my processing budget on the 40-minute test to draw out the setup, procedure and failure cases. **The weight I give a source and what I’d spend to process it are separate decisions.**
+
+Suppose all I remember about the test is the word “retry.” Through MCP, an assistant can use `search_items` to find a matching excerpt, `get_item` to inspect its origin, material status and applicable summaries, and `read_text` to read the surrounding text. Those queries work on saved material without triggering a paid model call.
+
+### Where does the system pick up after an interruption?
+
+I keep collection, material processing, model calls and queries in separate Python modules within one application. They share PostgreSQL. That keeps the system manageable for one developer and lets me save the origin of an article and schedule text extraction in a single transaction. Even if the process stops immediately after commit, the next step is on record.
+
+A local transaction can’t tell me what happened to a request already sent to an external model. Retrying after a lost receipt could mean paying twice. I’d rather leave that work pending until I can reconcile it. **Some jobs can resume straight away. Others need an answer about the previous attempt first.**
+
+## Current status and a hands-on example
+
+As of December 28, 2026, the system I designed and built includes subscriptions, individual submissions, article extraction, video captions and transcription, short and selective detailed summaries, assistant search and Feishu delivery. I’ve rehearsed historical migration and recovery in isolation. Coverage over time, sustained operation and the production switch still need verification. Processing one URL says little about coverage of an entire platform.
+
+One test illustrates why these distinctions matter. After a stored summary was altered, search could still find the source text. The invalid summary had to disappear from results and could no longer trigger a paid detailed summary. A completed job tells me very little about whether its output is usable today.
+
+<details>
+<summary>Three earlier offline experiments</summary>
+
+- Repeating “中文句子。” 1,300 times produced 6,500 characters. The four spans of 2,000, 2,000, 2,000 and 500 characters reassembled to match the input exactly.
+- With the same fixture, 3,200 sentences fit into eight segments. At 3,201 the policy in that test blocked processing and kept the full text.
+- A simulated edit changed a Chinese book club notice from Wednesday to Friday. Both titles were 21 UTF-8 bytes long. Comparing the fields on readback caught the change.
+
+These local tests used no paid model calls or live Feishu writes.
+
+</details>
+
+[Explore the standalone lab](https://github.com/LucasGuoo/clawer-evidence-lab/blob/main/README.en.md) · [Download the bilingual offline demo](https://github.com/LucasGuoo/clawer-evidence-lab/releases/latest/download/clawer-evidence.html)
+
+The lab uses fictional data. Check a quote in context, look for gaps in a segmented document and see whether the text you read back is what you sent. The full service and my personal library remain private.
+
+The question I want to judge Clawer by is simple. **When I come back a month later, can I explain why I changed my mind and point to the material that changed it?**

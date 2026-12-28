@@ -1,30 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 432" role="img" aria-labelledby="title">
-<title id="title">从资料入站到原文检索</title>
-<rect width="880" height="432" rx="16" fill="#f7f8f5"/>
-<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
-<rect x="24" y="24" width="246" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
-<text x="147.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">订阅计划</text>
-<text x="147.0" y="87.0" font-size="16" fill="#425952">RSS 定时检查</text>
-<rect x="317" y="24" width="246" height="84" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
-<text x="440.0" y="62.0" font-weight="bold" font-size="21" fill="#163c33">独立链接</text>
-<text x="440.0" y="87.0" font-size="16" fill="#425952">显式提交一篇文章</text>
-<rect x="610" y="24" width="246" height="84" rx="10" fill="#dceee4" stroke="#dceee4"/>
-<text x="733.0" y="62.0" font-weight="bold" font-size="21" fill="#125644">快摘与主题</text>
-<text x="733.0" y="87.0" font-size="16" fill="#125644">完整材料 + 处理许可</text>
-<path d="M147 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<path d="M440 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<path d="M711 152V111m-6 6l6 -7 6 7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<path d="M755 108V149m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<rect x="24" y="152" width="832" height="100" rx="10" fill="#125644" stroke="#125644"/>
-<text x="440.0" y="198.0" font-weight="bold" font-size="21" fill="#ffffff">PostgreSQL</text>
-<text x="440.0" y="223.0" font-size="16" fill="#f4fffb">发布条目与出处　 / 　正文与指纹　 / 　处理结果　 / 　任务与回执</text>
-<path d="M219 252V299m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<path d="M661 252V299m-6 -6l6 7 6 -7" fill="none" stroke="#125644" stroke-width="2" stroke-linejoin="round"/>
-<rect x="24" y="302" width="390" height="102" rx="10" fill="#dceee4" stroke="#dceee4"/>
-<text x="219.0" y="349.0" font-weight="bold" font-size="21" fill="#125644">MCP 查询</text>
-<text x="219.0" y="374.0" font-size="16" fill="#125644">搜索 → 核对来源 → 分页读原文</text>
-<rect x="466" y="302" width="390" height="102" rx="10" fill="#ffffff" stroke="#c9d6d1"/>
-<text x="661.0" y="349.0" font-weight="bold" font-size="21" fill="#163c33">飞书同步 · 可选</text>
-<text x="661.0" y="374.0" font-size="16" fill="#425952">写前核对，写后回读</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 665" role="img" aria-labelledby="title desc">
+<title id="title">Clawer 2.0 · 从订阅到查阅</title>
+<desc id="desc">同一套后台调度文章与视频处理，原始材料和分析结果分开保存，助手和飞书读取已存资料。</desc>
+<rect x="0" y="0" width="820" height="665" rx="10" fill="#f6f8f4" stroke="#f6f8f4"/>
+<g font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="24" width="368" height="86" rx="10" fill="#fff" stroke="#d1dcd5"/><text x="210" y="59" text-anchor="middle" font-size="22" font-weight="650" fill="#123d34">持续关注的来源</text><text x="210" y="89" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">订阅更新 · 按需补采历史</text>
+<rect x="426" y="24" width="368" height="86" rx="10" fill="#fff" stroke="#d1dcd5"/><text x="610" y="59" text-anchor="middle" font-size="22" font-weight="650" fill="#123d34">临时看到的链接</text><text x="610" y="89" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">只收这一次发布</text>
+<path d="M210 111v29m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 111v29m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="144" width="768" height="232" rx="10" fill="#e6eee7" stroke="#c8d7cc"/>
+<text x="410" y="179" text-anchor="middle" font-size="21" font-weight="600" fill="#245344">后台任务　/　先记下出处，再准备可读材料</text>
+<rect x="44" y="200" width="356" height="106" rx="10" fill="#fff" stroke="#fff"/>
+<rect x="420" y="200" width="356" height="106" rx="10" fill="#fff" stroke="#fff"/>
+<text x="222" y="240" text-anchor="middle" font-size="22" font-weight="650" fill="#183b33">文章</text>
+<text x="222" y="274" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">提取正文 · 核对完整性</text>
+<text x="598" y="240" text-anchor="middle" font-size="22" font-weight="650" fill="#183b33">视频</text>
+<text x="598" y="274" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">优先用字幕 · 按需转写</text>
+<text x="410" y="351" text-anchor="middle" font-size="19" font-weight="600" fill="#245344">完整材料经授权后生成快摘，按需生成详摘</text>
+<path d="M210 377v29m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 377v29m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="410" width="768" height="104" rx="10" fill="#134d40" stroke="#134d40"/>
+<text x="410" y="451" text-anchor="middle" font-size="24" font-weight="650" fill="#fff">共享资料库　/　PostgreSQL</text>
+<text x="410" y="486" text-anchor="middle" font-size="19" font-weight="400" fill="#e2f4e8">发布与出处　·　正文与转写　·　快摘与详摘　·　任务与回执</text>
+<path d="M210 515v35m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 515v35m-6 -6l6 6 6-6" fill="none" stroke="#397564" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="555" width="368" height="86" rx="10" fill="#deeee6" stroke="#a6c9b6"/><text x="210" y="590" text-anchor="middle" font-size="22" font-weight="650" fill="#123d34">个人助手　/　MCP</text><text x="210" y="620" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">查找片段 · 回到原文</text>
+<rect x="426" y="555" width="368" height="86" rx="10" fill="#deeee6" stroke="#a6c9b6"/><text x="610" y="590" text-anchor="middle" font-size="22" font-weight="650" fill="#123d34">飞书多维表格</text><text x="610" y="620" text-anchor="middle" font-size="18" font-weight="400" fill="#435c54">浏览已同步的资料</text>
+</g></svg>
