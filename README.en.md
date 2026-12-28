@@ -1,7 +1,5 @@
 <p align="right"><a href="https://github.com/LucasGuoo">中文</a> · <strong>English</strong></p>
 
-![Lucas · Software developer](./lucas.svg)
-
 ## Hi, I’m Lucas
 
 I build **business software and automation tools**. I led the design and rollout of CRM and project delivery systems that connect customer follow-ups, contracts and project handoffs. I also use Python to collect and sync policy data and maintain services on Linux.

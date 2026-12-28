@@ -1,7 +1,5 @@
 <p align="right"><strong>中文</strong> · <a href="https://github.com/LucasGuoo/LucasGuoo/blob/main/README.en.md">English</a></p>
 
-![Lucas · 软件开发工程师](./lucas.svg)
-
 ## 你好，我是 Lucas
 
 我做**业务系统和自动化工具**。工作中，我主导过 CRM 和项目交付系统的设计与上线，把客户跟进、合同和项目交接串起来。也用 Python 采集和同步政策数据，在 Linux 上部署、维护服务。
