@@ -8,7 +8,9 @@
 
 **Python · aiohttp · SQLite · systemd · GitHub Actions**
 
-[动手试试 · Ops Console Lab](https://github.com/LucasGuoo/ops-console-lab)　把一条恢复消息的时间从 08:02 改到 08:04，看看 08:05 的异常会算作同一次故障，还是另起一次。只需 Python 和本地临时数据库。
+[查看回放预览](https://github.com/LucasGuoo/ops-console-lab) · [下载离线演示 ZIP](https://github.com/LucasGuoo/ops-console-lab/archive/refs/heads/main.zip)
+
+解压后用浏览器打开 `replay.html`。把一条恢复消息的时间从 08:02 改到 08:04，看看 08:05 的异常会算作同一次故障，还是另起一次。页面读取预先生成的记录，也可以用 Python 和临时 SQLite 数据库复验。
 
 ## 从部署方式开始划分职责
 

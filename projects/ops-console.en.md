@@ -8,7 +8,9 @@ I turned the retry and alert handling I kept rebuilding into a template for indi
 
 **Python · aiohttp · SQLite · systemd · GitHub Actions**
 
-[Try Ops Console Lab](https://github.com/LucasGuoo/ops-console-lab/blob/main/README.en.md) · Move a recovery signal from 08:02 to 08:04 and see whether the failure at 08:05 starts a new incident. The replay runs locally with Python and a temporary SQLite database.
+[Preview Ops Console Lab](https://github.com/LucasGuoo/ops-console-lab/blob/main/README.en.md) · [Download the offline replay ZIP](https://github.com/LucasGuoo/ops-console-lab/archive/refs/heads/main.zip)
+
+Extract the ZIP, open `replay.html` and select **English**. Move a recovery signal from 08:02 to 08:04 and see whether the failure at 08:05 starts a new incident. The page uses recorded results you can reproduce with Python and a temporary SQLite database.
 
 ## The deployment model sets the boundaries
 

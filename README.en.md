@@ -20,6 +20,10 @@ The 8 a.m. report hasn’t arrived. Did the job run? Did delivery fail? I track 
 
 Dinner with friends can have its own spending plan or count toward my everyday food budget. I used React Native and SQLite to keep purchases, ledger entries and reversals consistent across both views.
 
+## Engineering notes
+
+Why did one call leave two log entries? How could an exact quote make me miss the last bus? [Three short notes](https://github.com/LucasGuoo/LucasGuoo/blob/main/writing/README.en.md) on how I check what a system tells me.
+
 ## Tools I use
 
 - [**DingTalk AI Table**](https://github.com/LucasGuoo/dingtalk-aitable/blob/main/README.en.md) · Inspect fields and allowed values in Python before importing Excel rows.

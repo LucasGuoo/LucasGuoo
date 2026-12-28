@@ -20,6 +20,10 @@ AI 引用的原话没错，为什么结论还是错了？我把采集、正文�
 
 一顿聚餐可以单独做计划，也可以占用日常餐饮预算。我用 React Native 和 SQLite 把购买、记账和撤销连起来，用同一份流水算清总支出和预算余额。
 
+## 技术思考
+
+一次执行为什么留下两条日志？引文一字不差，为什么还可能错过末班车？我把这些问题和验证过程写成了[三篇短记](https://github.com/LucasGuoo/LucasGuoo/blob/main/writing/README.md)。
+
 ## 平时用的工具
 
 - [**钉钉 AI 表格**](https://github.com/LucasGuoo/dingtalk-aitable) · 用 Python 检查字段和选项，再从 Excel 批量导入。
