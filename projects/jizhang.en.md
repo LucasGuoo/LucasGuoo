@@ -2,6 +2,8 @@
 
 # Jizhang · From a shopping list to a monthly ledger
 
+This case study looks back at an early build. The descriptions of batch purchases, reporting, budget alerts and local storage refer to that version.
+
 Suppose I spend ¥60 on groceries for a dinner with friends. I want to check the item off my shopping list and find the expense in my ledger. But I’ve planned this dinner separately, so I may want to leave my everyday food allowance alone.
 
 That small requirement shaped the data model. **What I plan to buy, what I actually spend and what counts against a budget are three different questions.** I designed the interactions and data model, built the client and handled testing and the release workflow.
@@ -62,4 +64,4 @@ This lets me check whether any partial write survived, even when the screen repo
 
 ## Planning for a change of device
 
-The ledger lives on the phone and needs no cloud account. At startup the app checks older databases for missing columns. Restore checks the backup format and version, then replaces seven tables in dependency order inside a transaction. A failure rolls the changes back. The app lock controls access to the interface and backup files have their own protection. The primary database currently uses ordinary SQLite without full-database encryption.
+The ledger lives on the phone and needs no cloud account. At startup the app checks older databases for missing columns. Restore checks the backup format and version, then replaces seven tables in dependency order inside a transaction. A failure rolls the changes back. The app lock controls access to the interface and backup files have their own protection. This early build used ordinary SQLite without full-database encryption.
